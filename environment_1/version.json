@@ -1,0 +1,215 @@
+{
+  "version": 16,
+  "history": [
+    {
+      "version": 2,
+      "model_name": "main_model_v2",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "16:17:51"
+    },
+    {
+      "version": 3,
+      "model_name": "main_model_v3",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "16:21:28"
+    },
+    {
+      "version": 4,
+      "model_name": "main_model_v4",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "20:07:18"
+    },
+    {
+      "version": 5,
+      "model_name": "main_model_v5",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "20:28:03"
+    },
+    {
+      "version": 6,
+      "model_name": "main_model_v6",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "21:20:50"
+    },
+    {
+      "version": 7,
+      "model_name": "main_model_v7",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "21:28:49"
+    },
+    {
+      "version": 8,
+      "model_name": "main_model_v8",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "21:36:08"
+    },
+    {
+      "version": 9,
+      "model_name": "main_model_v9",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "22:33:29"
+    },
+    {
+      "version": 10,
+      "model_name": "main_model_v10",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "22:58:00"
+    },
+    {
+      "version": 11,
+      "model_name": "main_model_v11",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "22:58:22"
+    },
+    {
+      "version": 12,
+      "model_name": "main_model_v12",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "23:21:32"
+    },
+    {
+      "version": 13,
+      "model_name": "main_model_v13",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "23:31:13"
+    },
+    {
+      "version": 14,
+      "model_name": "main_model_v14",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "23:34:54"
+    },
+    {
+      "version": 15,
+      "model_name": "main_model_v15",
+      "source": "stock_market_2_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_2_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "23:38:25"
+    },
+    {
+      "version": 16,
+      "model_name": "main_model_v16",
+      "source": "stock_market_1_v2",
+      "nodes": [
+        "Base (n=1000)",
+        "stock_market_1_v2 (n=600)"
+      ],
+      "weights": [
+        0.625,
+        0.375
+      ],
+      "ts": "23:38:57"
+    }
+  ]
+}

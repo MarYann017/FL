@@ -1,0 +1,54 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run FL System (orchestrator)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/orchestrator.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false
+    },
+    {
+      "name": "ENV-1 Server only (port 5001)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/environment_1/server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "SM-1 Server only (port 5002)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/environment_2/stock_market_1/server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "SM-2 Server only (port 5003)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/environment_2/stock_market_2/server.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Start All Servers (run_servers.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run_servers.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Generate Charts (visualize.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/results/visualize.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
